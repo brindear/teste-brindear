@@ -1,6 +1,13 @@
 .container {
-  display: var(--display-container);
-  min-height: var(--min-height-Container);
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  padding: 50px 0 100px;
+  min-height: 60vh;
+  width: 100%;
+
+  @media screen and (min-width: 1024px) {
+    padding-left: 30px;
+  }
 }
 
 .sidebarDesktop {
@@ -77,4 +84,50 @@
 .content {
   flex: var(--flex-content-my-account);
   padding: var(--padding-content-my-account);
+  width: 100%;
+
+  @media screen and (max-width: 1024px) {
+    padding: 0 1rem 1rem 0;
+  }
+
+  @media screen and (min-width: 1025px) {
+    width: 90%;
+  }
+}
+
+// ________
+
+.myAccount {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--primary-color);
+  border-radius: 5px;
+  gap: 30px;
+  padding: 30px;
+  font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+
+  .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+
+    @media screen and (max-width: 1024px) {
+      grid-template-columns: 1fr;
+    }
+
+    .item {
+      width: 60%;
+
+      .title {
+        font-size: 20px;
+        font-weight: 600;
+        color: var(--primary-color);
+      }
+
+      .text {
+        color: var(--dark-label-color);
+        font-size: 16px;
+      }
+    }
+  }
 }

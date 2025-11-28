@@ -1,0 +1,54 @@
+/* styles.module.scss */
+.modal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalContent {
+  background: #fff;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 800px;
+  padding: 32px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  outline: none;
+}
+
+:global(.css-1usuzwp-MuiButtonBase-root-MuiTab-root.Mui-selected) {
+  color: var(--primary-color) !important;
+}
+
+:global(span.MuiTabs-indicator.css-1qltlow-MuiTabs-indicator) {
+  background-color: var(--primary-color) !important;
+}
+
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.MuiTabs-root {
+  margin-bottom: 16px;
+}
+
+.MuiTab-root {
+  font-weight: 600;
+}
+
+.MuiButton-containedPrimary {
+  margin-top: 16px;
+}
+
+.loginButton {
+  background-color: var(--primary-color) !important;
+}
+
+@media (max-width: 500px) {
+  .modalContent {
+    padding: 24px;
+    margin: 0 16px;
+  }
+}

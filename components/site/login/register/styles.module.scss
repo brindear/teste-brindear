@@ -1,0 +1,65 @@
+.register {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+
+    .containerContent {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        max-height: 400px;
+        overflow-y: auto;
+    }
+
+    .clientInfo {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+
+        @media screen and (max-width: 1024px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+
+        @media screen and (max-width: 1024px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .street {
+        display: grid;
+        grid-template-columns: 4fr 1fr;
+        gap: 10px;
+        
+        @media screen and (max-width: 1024px) {
+            grid-template-columns: 3fr 1fr;
+        }
+    }
+
+    .zipCode {
+        display: grid;
+        grid-template-columns: 2fr 3fr 1fr;
+        gap: 10px;
+
+        
+        @media screen and (max-width: 1024px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .sectionTitle {
+        color: var(--primary-color);
+        font-weight: 600;
+        font-size: 18px;
+    }
+
+    .button {
+        background-color: var(--primary-color);
+    }
+}

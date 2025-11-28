@@ -1,0 +1,132 @@
+.quotes {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+
+    h1 {
+        font-size: 30px;
+        color: var(--primary-color);
+    }
+
+    .quote {
+        display: flex;
+        flex-direction: column;
+
+        .header {
+            display: flex;
+            flex-direction: row;
+            background-color: var(--secondary-color);
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            color: #FFF;
+            padding: 15px 30px;
+
+            .info {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                width: 100%;
+
+                @media screen and (max-width: 1024px) {
+                    flex-direction: column-reverse;
+                    gap: 10px;
+                    padding: 15px 0;
+                }
+
+                .item {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 8px;
+
+                    .title {
+                        font-weight: 700;
+                        font-size: 18px;
+                    }
+
+                    .text {
+                        font-size: 16px;
+                    }
+
+                    .orderId {
+                        @media screen and (max-width: 1024px) {
+                            font-size: 16px;
+                        }
+                    }
+
+                    .status {
+                        font-size: 14px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        color: #000;
+                        font-weight: 600;
+                        border-radius: 5px;
+                        padding: 5px;
+
+                        &.pending {
+                            background-color: var(--alert-color);
+                        }
+
+                        &.expired {
+                            background-color: var(--danger-color);
+                            color: #FFF;
+                        }
+                    }
+                }
+            }
+        }
+
+        .order {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            border: 1px solid var(--primary-color);
+            border-top: none;
+            border-bottom-left-radius: 5px;
+            border-bottom-right-radius: 5px;
+
+            .products {
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+                width: 100%;
+
+                .product {
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    gap: 30px;
+                    border-bottom: 1px solid #000;
+                    padding-bottom: 20px;
+
+                    @media screen and (max-width: 1024px) {
+                        flex-direction: column;
+                        align-items: flex-start;
+                        gap: 20px;
+                    }
+
+                    .productName {
+                        font-size: 18px;
+                        font-weight: 600;
+                    }
+                }
+
+                .product:last-child {
+                    margin-bottom: 30px;
+                }
+            }
+
+            .actions {
+                .quoteButton {
+                    background-color: var(--primary-color);
+                    font-size: 14px !important;
+                    font-weight: 700;
+                    height: 40px;
+                }
+            }
+        }
+    }
+}

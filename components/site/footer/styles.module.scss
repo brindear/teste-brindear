@@ -1,0 +1,145 @@
+.footer {
+    background-color: #151142;
+    width: 100%;
+    padding: 40px 40px;
+    color: #FFF;
+    font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @media screen and (max-width: 768px) {
+        margin: 80px 0 0;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        width: var(--container-width);
+
+        @media screen and (min-width: 1025px) {
+            max-width: var(--container-max-width-notebook);
+        }
+
+        @media screen and (min-width: 1600px) {
+            max-width: var(--container-max-width-desktop);
+        }
+
+        .menusContainer {
+            display: grid;
+            grid-template-columns: 1fr 3fr 1fr;
+            gap: 15px;
+
+            @media screen and (max-width: 1024px) {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
+            .logoContainer {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+
+                .text {
+                    font-size: 14px;
+                }
+
+                .socialMedia {
+                    display: flex;
+                    flex-direction: row;
+                    gap: 20px;
+                    align-items: center;
+                }
+            }
+
+            .menus {
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                gap: 50px;
+
+                @media screen and (max-width: 1024px) {
+                    flex-direction: column;
+                }
+
+                .menuContainer {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px;
+
+                    .menuTitle {
+                        font-size: 18px;
+                        font-weight: 600;
+                    }
+
+                    .submenus {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 20px;
+
+                        .menuLink {
+                            font-size: 16px;
+                            text-decoration: none;
+                            color: #FFF;
+                        }
+                    }
+                }
+            }
+
+            .contact {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+
+                .menuTitle {
+                    font-size: 18px;
+                    font-weight: 600;
+                }
+
+                .content {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px;
+                }
+
+                .infoText {
+                    font-size: 14px;
+                }
+
+                .itemContainer {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+                    border-bottom: 1px solid #FFF;
+                    width: 60%;
+                    padding-bottom: 15px;
+
+                    .itemTitle {
+                        font-size: 16px;
+                    }
+                }
+
+                .itemContainer:last-child {
+                    border-bottom: none;
+                }
+            }
+        }
+
+        .companyInfo {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            border-top: 1px solid #FFF;
+            padding: 30px 0 0;
+
+            .text {
+                font-size: 16px;
+
+                @media screen and (max-width: 768px) {
+                    font-size: 12px;
+                }
+            }
+        }
+    }
+}

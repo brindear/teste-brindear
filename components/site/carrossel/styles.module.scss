@@ -1,0 +1,83 @@
+.carousel {
+  width: var(--carousel-width);
+  height: auto;
+  max-height: var(--carousel-height);
+  margin-top: 90px;
+
+  :global(.swiper) {
+    width: var(--swiper-width);
+    height: auto;
+  }
+
+  :global(.swiper-slide) {
+    display: var(--swiper-slide-display);
+    justify-content: var(--swiper-slide-justify-content);
+    align-items: var(--swiper-slide-align-items);
+  }
+
+  @media (max-width: 1023px) {
+    :global(.swiper-pagination-bullet) {
+      width: var(--swiper-pagination-bullet-width);
+      height: var(--swiper-pagination-bullet-height);
+      border-radius: var(--swiper-pagination-bullet-active-border-radius);
+      background-color: var(--swiper-pagination-bullet-background-color);
+      opacity: var(--swiper-pagination-bullet-opacity);
+      margin: 0 5px;
+      box-shadow: 0px 0px 8px 1px rgba(255, 255, 255, 0.15);
+      -webkit-box-shadow: 0px 0px 8px 1px rgba(255, 255, 255, 0.15);
+      -moz-box-shadow: 0px 0px 8px 1px rgba(255, 255, 255, 0.15);
+    }
+
+    :global(.swiper-pagination-bullet-active) {
+      background: var(--swiper-pagination-bullet-active-background);
+      width: var(--swiper-pagination-bullet-active-width);
+      border-radius: var(--swiper-pagination-bullet-active-border-radius);
+      opacity: var(--swiper-pagination-bullet-active-opacity);
+    }
+  }
+
+  @media (min-width: 1024px) {
+
+    :global(.swiper-pagination) {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      left: auto !important;
+      width: auto !important;
+      display: flex;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
+    :global(.swiper-pagination-bullet) {
+      background: none !important;
+      width: auto !important;
+      height: auto !important;
+      border-radius: 7px !important;
+      opacity: 1 !important;
+      margin: 0 !important;
+      display: inline-flex !important;
+      padding: 4px !important;
+      border: 2px solid #838383;
+    }
+
+    :global(.swiper-pagination-bullet-active) {
+      border: 2px solid #FFF;
+    }
+
+    .thumb {
+      width: 87px;
+      height: 45px;
+      object-fit: cover;
+      border-radius: 2px;
+      transition: opacity 0.3s, transform 0.3s;
+      cursor: pointer;
+
+      &.swiper-pagination-bullet-active {
+        opacity: 1;
+        transform: scale(1.05);
+        border: 2px solid #FFF;
+      }
+    }
+  }
+}

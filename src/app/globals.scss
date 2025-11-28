@@ -1,12 +1,191 @@
 :root {
-  /* Colors */
-  --background: #E8E8E8;
+  --background: #ffffff;
   --primary-color: #151142;
   --primary-color-hover: #15114283;
   --secondary-color: #E7512E;
+  --success-color: #25D366;
   --white-label-color: #FFFFFF;
   --dark-label-color: #0d0a29;
+  --danger-color: #850000;
+  --alert-color: #ffa600;
 
+  // Container
+  --container-max-width-notebook: 1300px;
+  --container-max-width-desktop: 1300px;
+  --container-width: 100%;
+
+  // Header
+  // _________________________________________________________________________________
+  --header-display: flex;
+  --header-justify-content: space-between;
+  --header-align-items: center;
+  --header-padding: 10px 40px;
+  --header-padding-mobile: 10px 20px;
+  --header-height: 60px;
+  --header-position: relative;
+
+  --header-logo-max-width: 160px;
+  --header-logo-width: 100%;
+  --header-logo-height: auto;
+
+  --header-menu-display: flex;
+  --header-menu--mobile-display: none;
+  --header-menu-gap: 40px;
+  --header-menu--mobile-gap: 20px;
+  --header-menu--mobile-position: absolute;
+  --header-menu--mobile-top: 60px;
+  --header-menu--mobile-left: 0;
+  --header-menu--mobile-right: 0;
+  --header-menu--mobile-background: #FFF;
+  --header-menu--mobile-flex-direction: column;
+  --header-menu--mobile-align-items: flex-start;
+  --header-menu--mobile-padding: 20px 16px;
+
+  --header-menu-link-text-decoration: none;
+  --header-menu-link-text-color: #000;
+  --header-menu-link-position: relative;
+  --header-menu-mobile-link-font-size: 18px;
+  --header-menu-mobile-link-border-bottom: 1px solid #ddd;
+  --header-menu-mobile-link-width: 100%;
+  --header-menu-mobile-link-padding-bottom: 15px;
+
+  --header-menu-link-after-content: "";
+  --header-menu-link-after-width: 0;
+  --header-menu-link-after-heigth: 4px;
+  --header-menu-link-after-background-color: var(--primary-color);
+  --header-menu-link-after-position: absolute;
+  --header-menu-link-after-bottom: -10px;
+  --header-menu-link-after-left: 0;
+  --header-menu-link-after-transition: 0.5s ease-in-out;
+
+  --header-menu-link-hover-text-color: var(--primary-color);
+
+  --header-menu-link-after-hover-width: 100%;
+
+  --header-menu-mobile-actions-desktop: none;
+  --header-menu-mobile-actions-display: flex;
+  --header-menu-mobile-actions-gap: 20px;
+  --header-menu-mobile-actions-margin-top: 20px;
+  --header-menu-mobile-actions-justify-content: flex-start;
+  --header-menu-mobile-actions-flex-direction: column;
+  --header-menu-mobile-actions-width: 100%;
+
+  --header-menu-actions-desktop-display: flex;
+  --header-menu-actions-desktop-gap: 20px;
+  --header-menu-actions-desktop-align-items: center;
+
+  --header-menu-menu-toggle-desktop-display: none;
+  --header-menu-menu-toggle-desktop-background: none;
+  --header-menu-menu-toggle-desktop-border: none;
+  --header-menu-menu-toggle-desktop-cursor: pointer;
+
+  --header-menu-menu-desktop-only: inline-flex;
+  // _________________________________________________________________________________
+
+
+  // Banner
+  // _________________________________________________________________________________
+  --banner-width: 100%;
+  --banner-max-height: 400px;
+  // _________________________________________________________________________________
+
+
+  // Carrossel
+  // _________________________________________________________________________________
+  --carousel-width: 100%;
+  --carousel-height: 400px --swiper-width: 100%;
+  --swiper-height: 100%;
+
+  --swiper-slide-display: flex;
+  --swiper-slide-justify-content: center;
+  --swiper-slide-align-items: center;
+
+  --swiper-pagination-bullet-width: 35px;
+  --swiper-pagination-bullet-height: 10px;
+  --swiper-pagination-bullet-background-color: #a4a4a4;
+  --swiper-pagination-bullet-opacity: 0.7;
+
+  --swiper-pagination-bullet-active-background: var(--primary-color) !important;
+  --swiper-pagination-bullet-active-width: 57px;
+  --swiper-pagination-bullet-active-border-radius: 7px;
+  --swiper-pagination-bullet-active-opacity: 1;
+
+  // Shelf 2
+  --swiper-pagination-bullet-active-background-shelf-2: var(--background) !important;
+  // _________________________________________________________________________________
+
+  // Botões
+  // _________________________________________________________________________________
+  // _________________________________________________________________________________
+
+  // Card de Produto
+  // _________________________________________________________________________________
+  // _________________________________________________________________________________
+
+  // Prateleiras
+  // _________________________________________________________________________________
+  --shelf-width: 100%;
+  --shelf-padding: 40px 20px;
+  --shelf-padding-mobile: 40px 16px;
+  --shelf-box-sizing: border-box;
+  --shelf-display: flex;
+  --shelf-justify-content: center;
+  --shelf-align-items: center;
+
+  --shelf-title-font-size: 26px;
+  --shelf-title-font-size-mobile: 20px;
+  --shelf-title-font-weight: 800;
+  --shelf-title-text-color: #222121;
+  --shelf-title-text-transform: uppercase;
+  --shelf-title-margin: 0 0 40px 0;
+
+  --shelf-carousel-display: flex;
+  --shelf-carousel-gap: 20px;
+  --shelf-carousel-align-items: flex-start;
+  --shelf-carousel-flex-direction-mobile: column;
+
+  --shelf-image-width: 100%;
+  --shelf-image-height: 630px;
+  --shelf-image-flex-shrink: 0;
+  --shelf-image-display-desktop: flex;
+  --shelf-image-display-mobile: none;
+  --shelf-image-align-items: center;
+  --shelf-image-justify-content: center;
+
+  --shelf-image-img-width: 100%;
+  --shelf-image-img-height: 100%;
+  --shelf-image-img-object-fit: cover;
+
+  --shelf-swiper-flex: 1;
+  --shelf-global-swiper-width: 100%;
+  --shelf-global-swiper-height: auto;
+
+  --shelf-global-swiper-wrapper-height: 470px;
+
+  --shelf-global-swiper-pagination-bottom: 0 !important;
+
+  --listing-shelf-display: grid;
+  --listing-shelf-gap: 50px 20px;
+  --listing-shelf-grid-template-columns-mobile: repeat(1, 1fr);
+  --listing-shelf-grid-template-columns-tablet: repeat(2, 1fr);
+  --listing-shelf-grid-template-columns-notebook: repeat(3, 1fr);
+  --listing-shelf-grid-template-columns-desktop: repeat(4, 1fr);
+  // _________________________________________________________________________________
+
+  // Cleintes
+  // _________________________________________________________________________________
+  // _________________________________________________________________________________
+
+  // Mini Banners
+  // _________________________________________________________________________________
+  // _________________________________________________________________________________
+
+  // Footer
+  // _________________________________________________________________________________
+  // _________________________________________________________________________________
+
+  // Minha Conta
+  // _________________________________________________________________________________
   // Menu Lateral MyAccount
   // > Container
   --display-container: flex;
@@ -58,23 +237,27 @@
   // > Content My Account
   --flex-content-my-account: 1;
   --padding-content-my-account: 2rem;
+  // _________________________________________________________________________________
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+$primary-color: var(--primary-color);
+$secondary-color: var(--secondary-color);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  padding: 0;
-  margin: 0;
-  background: var(--background);
-  color: var(--foreground);
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: Arial, sans-serif;
+  background-color: #fbf8f5;
 }
 
-main {
-  padding: var(--padding-main);
+.css-1808mag-MuiPaper-root-MuiAccordion-root::before {
+  background-color: transparent !important;
 }
+
+// .css-vuhw6e-MuiButtonBase-root-MuiSwitchBase-root-MuiCheckbox-root.Mui-checked {
+//   color: var(--primary-color) !important;
+// }

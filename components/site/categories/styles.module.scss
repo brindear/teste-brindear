@@ -1,0 +1,147 @@
+.categories {
+    width: var(--shelf-width);
+    padding: var(--shelf-padding);
+    box-sizing: var(--shelf-box-sizing);
+    display: var(--shelf-display);
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+
+    @media screen and (max-width: 768px) {
+        padding: var(--shelf-padding-mobile);
+    }
+
+    .container {
+        width: var(--container-width);
+
+        @media screen and (min-width: 1025px) {
+            max-width: var(--container-max-width-notebook);
+        }
+
+        @media screen and (min-width: 1600px) {
+            max-width: var(--container-max-width-desktop);
+        }
+
+        .Carrossel {
+            display: var(--shelf-carousel-display);
+            gap: 15px;
+            align-items: var(--shelf-carousel-align-items);
+
+            @media (max-width: 1023px) {
+                flex-direction: var(--shelf-carousel-flex-direction-mobile);
+            }
+
+            .shelfImage {
+                width: var(--shelf-image-width);
+                height: var(--shelf-image-height);
+                flex-shrink: var(--shelf-image-flex-shrink);
+                border-radius: var(--shelf-image-border-radius);
+                overflow: var(--shelf-image-overflow);
+                display: var(--shelf-image-display-desktop);
+                align-items: var(--shelf-image-align-items);
+                justify-content: var(--shelf-image-justify-content);
+
+                img {
+                    width: var(--shelf-image-img-width);
+                    height: var(--shelf-image-img-height);
+                    object-fit: var(--shelf-image-img-object-fit);
+                }
+
+                @media (max-width: 1023px) {
+                    display: var(--shelf-image-display-mobile);
+                }
+            }
+
+            .swiper {
+                flex: var(--shelf-swiper-flex);
+            }
+        }
+    }
+}
+
+
+.Carrossel {
+    :global(.swiper-slide) {
+        width: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        @media screen and (max-width: 768px) {
+            width: 100px;
+        }
+    }
+
+    :global(.swiper) {
+        width: var(--shelf-global-swiper-width);
+        height: 280px;
+
+        @media screen and (max-width: 768px) {
+            height: 180px;
+        }
+    }
+
+    :global(.swiper-wrapper) {
+        height: auto;
+        margin-left: -40%;
+
+        @media screen and (max-width: 768px) {
+            height: auto;
+            margin-left: -35%;
+        }
+    }
+
+    :global(.swiper-pagination) {
+        bottom: var(--shelf-global-swiper-pagination-bottom);
+    }
+
+    :global(.swiper-pagination-bullet) {
+        width: var(--swiper-pagination-bullet-width);
+        height: var(--swiper-pagination-bullet-height);
+        border-radius: var(--swiper-pagination-bullet-active-border-radius);
+        background-color: var(--swiper-pagination-bullet-background-color);
+        opacity: var(--swiper-pagination-bullet-opacity);
+        margin: 0 5px;
+        box-shadow: 0px 0px 8px 1px rgba(255, 255, 255, 0.15);
+        -webkit-box-shadow: 0px 0px 8px 1px rgba(255, 255, 255, 0.15);
+        -moz-box-shadow: 0px 0px 8px 1px rgba(255, 255, 255, 0.15);
+    }
+
+    :global(.swiper-pagination-bullet-active) {
+        background: var(--swiper-pagination-bullet-active-background);
+        width: var(--swiper-pagination-bullet-active-width);
+        border-radius: var(--swiper-pagination-bullet-active-border-radius);
+        opacity: var(--swiper-pagination-bullet-active-opacity);
+    }
+}
+
+.category {
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+
+    .categoryImage {
+        width: 200px;
+        height: 200px;
+        object-fit: contain;
+
+        @media screen and (max-width: 768px) {
+            width: 100px;
+            height: 100px;
+        }
+    }
+
+    .name {
+        color: var(--primary-color);
+        font-size: 18px;
+        font-weight: 700;
+
+        @media screen and (max-width: 768px) {
+            font-size: 12px;
+            text-align: center;
+        }
+    }
+}

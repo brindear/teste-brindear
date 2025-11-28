@@ -1,0 +1,126 @@
+.productCard {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+  text-decoration: none;
+
+  .productImage {
+    position: relative;
+    width: 100%;
+    height: 300px;
+
+    @media screen and (max-width: 768px) {
+      height: 200px;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .productButton {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background-color: #fff;
+      color: #000;
+      border: none;
+      border-radius: 5px;
+      width: 40px;
+      height: 40px;
+      cursor: pointer;
+      box-shadow: 0px 0px 7px 1px rgba(0, 0, 0, 0.38);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    &:hover .productButton {
+      opacity: 1;
+    }
+  }
+
+  .productInfo {
+    padding: 20px 0 0 0;
+
+    .productName {
+      font-size: 20px;
+      font-weight: bold;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      color: #000;
+
+      @media screen and (max-width: 768px) {
+        font-size: 15px;
+      }
+    }
+
+    .priceContainer {
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+      align-items: flex-end;
+
+      @media screen and (max-width: 768px) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+      }
+
+      .price {
+        font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        color: #000;
+
+        @media screen and (max-width: 768px) {
+          font-size: 18px;
+        }
+      }
+
+      .priceText {
+        font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+        font-size: 16px;
+        font-weight: 300;
+        color: #000;
+        margin-top: 0;
+
+        @media screen and (max-width: 768px) {
+          font-size: 14px;
+        }
+      }
+    }
+
+    .priceText {
+      font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      font-weight: 300;
+      color: #000;
+      margin-top: 10px;
+
+      @media screen and (max-width: 768px) {
+        font-size: 14px;
+      }
+    }
+  }
+
+  /* VARIAÇÃO DARK */
+  &.dark {
+    .productInfo {
+
+      .productName,
+      .priceContainer .price,
+      .priceContainer .priceText,
+      .priceText {
+        color: #fff;
+      }
+    }
+  }
+}

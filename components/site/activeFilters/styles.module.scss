@@ -1,0 +1,35 @@
+.activeFilters {
+   margin-bottom: 1rem;
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+   width: 100%;
+   max-width: 280px;
+
+   .filters {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+      flex-wrap: wrap;
+
+      .chip {
+         border-color: var(--primary-color);
+         color: var(--primary-color);
+         border-radius: 0;
+         font-size: 12px;
+         gap: 10px;
+         height: 25px;
+
+         svg {
+            color: var(--primary-color);
+            width: 20px;
+         }
+      }
+   }
+
+   .removeButton {
+      color: var(--shelf-title-text-color);
+      text-transform: capitalize;
+      text-decoration: underline;
+   }
+}

@@ -1,0 +1,95 @@
+.miniCart {
+    padding: 0 16px;
+
+    .header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 15px 0;
+
+        h2 {
+            font-size: 30px;
+            font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+            color: var(--primary-color);
+        }
+
+        .closeButton {
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+        }
+    }
+
+    .content {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        flex: 1;
+        overflow: hidden;
+        width: 100%;
+
+        .products {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 15px;
+
+            .listItem {
+                border-bottom: 1px solid var(--primary-color);
+                margin-bottom: 15px;
+                padding-bottom: 20px;
+            }
+
+            .listItem:last-child {
+                margin-bottom: 0;
+            }
+        }
+
+        .emptyCart {
+            width: 100%;
+            height: 100%;
+            max-height: 60vh;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+            color: var(--primary-color);
+        }
+
+        .footer {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            width: 100%;
+            padding-top: 15px;
+
+            .total {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                width: 100%;
+
+                .text {
+                    font-size: 18px;
+                    font-weight: 700;
+                    color: var(--primary-color);
+                }
+
+                .text:last-child {
+                    font-weight: 600;
+                    color: var(--secondary-color);
+                }
+            }
+
+            .addButton {
+                width: 100% !important;
+                background-color: var(--primary-color);
+            }
+
+            .addButton:disabled {
+                width: 100% !important;
+                background-color: var(--primary-color-hover);
+            }
+        }
+    }
+}

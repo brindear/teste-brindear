@@ -1,0 +1,297 @@
+.header {
+    display: var(--header-display);
+    justify-content: var(--header-justify-content);
+    align-items: var(--header-align-items);
+    padding: var(--header-padding);
+    height: var(--header-height);
+    width: 100%;
+    position: fixed;
+    background-color: var(--background);
+    z-index: 999;
+    top: 30px;
+
+    .leftSide {
+        display: flex;
+        gap: 55px;
+        align-items: center;
+    }
+
+    .logo {
+        max-width: var(--header-logo-max-width);
+        width: var(--header-logo-width);
+        height: var(--header-logo-height);
+    }
+
+    .menus {
+        display: var(--header-menu-display);
+        gap: var(--header-menu-gap);
+
+        a {
+            text-decoration: var(--header-menu-link-text-decoration);
+            color: #4e4e4e;
+            font-weight: 500;
+            font-size: 18px;
+            position: var(--header-menu-link-position);
+            font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+        }
+
+        a::after {
+            content: var(--header-menu-link-after-content);
+            width: var(--header-menu-link-after-width);
+            height: var(--header-menu-link-after-heigth);
+            background-color: var(--header-menu-link-after-background-color);
+            position: var(--header-menu-link-after-position);
+            bottom: var(--header-menu-link-after-bottom);
+            left: var(--header-menu-link-after-left);
+            transition: var(--header-menu-link-after-transition);
+            display: none;
+
+            @media screen and (min-width: 768px) {
+                display: flex;
+            }
+        }
+
+        a:hover {
+            color: var(--header-menu-link-hover-text-color);
+        }
+
+        a:hover::after {
+            width: var(--header-menu-link-after-hover-width);
+        }
+
+        .mobileActions {
+            display: var(--header-menu-mobile-actions-desktop);
+        }
+    }
+
+    .menuItem {
+        position: relative;
+
+        @media screen and (max-width: 768px) {
+            width: 100%;
+            border: none;
+        }
+    }
+
+    .dropdown {
+        display: none;
+        position: absolute;
+        top: 33px;
+        left: 0;
+        background: #FFF;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        padding: 20px;
+        min-width: 180px;
+        z-index: 10;
+
+        a {
+            display: block;
+            margin: 8px 14px;
+            font-size: 15px;
+            color: #444;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        a::after {
+            content: var(--header-menu-link-after-content);
+            width: var(--header-menu-link-after-width);
+            height: var(--header-menu-link-after-heigth);
+            background-color: var(--header-menu-link-after-background-color);
+            position: var(--header-menu-link-after-position);
+            bottom: var(--header-menu-link-after-bottom);
+            left: var(--header-menu-link-after-left);
+            transition: var(--header-menu-link-after-transition);
+            display: none;
+
+            @media screen and (min-width: 768px) {
+                display: flex;
+            }
+        }
+
+        a:hover {
+            display: none;
+
+            @media screen and (min-width: 768px) {
+                display: flex;
+            }
+        }
+    }
+
+    .menuItem:hover .dropdown {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        gap: 30px 50px;
+    }
+
+    .mobileDropdown {
+        display: none;
+        flex-direction: column;
+        padding-left: 10px;
+        margin-top: 15px;
+        gap: 10px;
+
+        a {
+            padding: 8px 0;
+            font-size: 16px;
+            color: #4e4e4e;
+            text-decoration: none;
+        }
+    }
+
+    .show {
+        display: flex;
+        overflow-y: auto;
+        max-height: 400px;
+        height: 100%;
+    }
+
+    @media (max-width: 768px) {
+        .dropdown {
+            display: none !important;
+        }
+    }
+
+    .actions {
+        display: var(--header-menu-actions-desktop-display);
+        gap: var(--header-menu-actions-desktop-gap);
+        align-items: var(--header-menu-actions-desktop-align-items);
+
+        .actionLink {
+            color: #000;
+            text-decoration: none;
+            background-color: transparent;
+            border: none;
+            padding: 0;
+            cursor: pointer;
+        }
+    }
+
+    .menuToggle {
+        display: var(--header-menu-menu-toggle-desktop-display);
+        background: var(--header-menu-menu-toggle-desktop-background);
+        border: var(--header-menu-menu-toggle-desktop-border);
+        cursor: var(--header-menu-menu-toggle-desktop-cursor);
+    }
+
+    .desktopOnly {
+        display: var(--header-menu-menu-desktop-only);
+    }
+}
+
+.searchForm {
+    input {
+        width: 250px;
+        max-width: 90vw;
+        padding: 0.5rem 2.5rem 0.5rem 1rem;
+        border: 1px solid #ccc;
+        border-radius: 25px;
+        outline: none;
+        font-size: 0.95rem;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+        &:focus {
+            border-color: #0070f3;
+            box-shadow: 0 0 8px rgba(0, 112, 243, 0.3);
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: var(--header-padding-mobile);
+
+        .mobileSearch {
+            width: 100%;
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+
+            input {
+                flex: 1;
+                padding: 10px 14px;
+                border-radius: 8px;
+                border: 1px solid #ccc;
+                font-size: 16px;
+            }
+
+            button {
+                background: none;
+                border: none;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+            }
+        }
+
+
+        .menus {
+            position: var(--header-menu--mobile-position);
+            top: var(--header-menu--mobile-top);
+            left: var(--header-menu--mobile-left);
+            right: var(--header-menu--mobile-right);
+            background: var(--header-menu--mobile-background);
+            flex-direction: var(--header-menu--mobile-flex-direction);
+            align-items: var(--header-menu--mobile-align-items);
+            gap: var(--header-menu--mobile-gap);
+            padding: var(--header-menu--mobile-padding);
+            display: var(--header-menu--mobile-display);
+
+            a {
+                font-size: var(--header-menu-mobile-link-font-size);
+                width: var(--header-menu-mobile-link-width);
+                padding-bottom: var(--header-menu-mobile-link-padding-bottom);
+                color: #444;
+                font-weight: 500;
+            }
+
+            .mobileMenuParent {
+                font-size: var(--header-menu-mobile-link-font-size);
+                width: var(--header-menu-mobile-link-width);
+                padding-bottom: var(--header-menu-mobile-link-padding-bottom);
+                color: #444;
+                font-weight: 400;
+            }
+
+            .mobileActions {
+                display: var(--header-menu-mobile-actions-display);
+                gap: var(--header-menu-mobile-actions-gap);
+                margin-top: var(--header-menu-mobile-actions-margin-top);
+                justify-content: var(--header-menu-mobile-actions-justify-content);
+                flex-direction: var(--header-menu-mobile-actions-flex-direction);
+                width: var(--header-menu-mobile-actions-width);
+
+                .myAccount {
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    gap: 5px;
+
+                    .myAccountText {
+                        color: #000;
+                        font-size: 15px;
+                    }
+                }
+            }
+        }
+
+        .menus.open {
+            display: flex;
+            z-index: 2;
+            height: calc(96vh - 60px);
+            overflow-y: auto;
+        }
+
+        .actions {
+            gap: 10px;
+
+            .desktopOnly {
+                display: none;
+            }
+        }
+
+        .menuToggle {
+            display: block;
+        }
+    }
+}

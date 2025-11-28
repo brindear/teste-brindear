@@ -1,0 +1,38 @@
+.active {
+  color: var(--white-label-color) !important;
+  font-weight: 600;
+
+  svg {
+    fill: var(--white-label-color);
+  }
+
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.actionLink {
+  background-color: transparent;
+  border: none;
+  width: 100px;
+  color: #808080;
+}
+
+.link {
+  color: #000;
+  text-decoration: none;
+}
+
+.search {
+  color: #000;
+  text-decoration: none;
+}
+
+.menuNavbar {
+
+  :global(.MuiBottomNavigation-root.css-r8tunr) {
+    background-color: var(--primary-color) !important;
+  }
+
+  .navIcon {
+    color: #808080;
+  }
+}

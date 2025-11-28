@@ -1,0 +1,172 @@
+.shelf {
+  width: var(--shelf-width);
+  box-sizing: var(--shelf-box-sizing);
+  display: var(--shelf-display);
+  justify-content: var(--shelf-justify-content);
+  align-items: var(--shelf-align-items);
+  position: relative;
+  margin: 64px 0;
+
+  background-color: #0B0D1A;
+
+  @media screen and (max-width: 768px) {
+    padding: var(--shelf-padding-mobile);
+  }
+
+  .shelfImage {
+    width: var(--shelf-image-width);
+    height: var(--shelf-image-height);
+    flex-shrink: var(--shelf-image-flex-shrink);
+    display: var(--shelf-image-display-desktop);
+    align-items: var(--shelf-image-align-items);
+    justify-content: var(--shelf-image-justify-content);
+    position: absolute;
+
+    img {
+      width: var(--shelf-image-img-width);
+      height: var(--shelf-image-img-height);
+      object-fit: var(--shelf-image-img-object-fit);
+    }
+
+    @media (max-width: 1023px) {
+      display: var(--shelf-image-display-mobile);
+    }
+  }
+
+  .container {
+    width: var(--container-width);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    @media screen and (max-width: 768px) {
+      align-items: center;
+    }
+
+    @media screen and (min-width: 1025px) {
+      max-width: var(--container-max-width-notebook);
+      padding: 50px 0;
+    }
+
+    @media screen and (min-width: 1600px) {
+      max-width: var(--container-max-width-desktop);
+    }
+
+    .shelfTitle {
+      font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+      font-size: var(--shelf-title-font-size);
+      font-weight: var(--shelf-title-font-weight);
+      color: #FFF;
+      margin: var(--shelf-title-margin);
+      display: flex;
+      justify-content: center;
+
+      @media screen and (max-width: 768px) {
+        font-size: var(--shelf-title-font-size-mobile);
+      }
+
+      span {
+        background-color: #0b0d1a;
+        padding: 0 20px;
+        z-index: 1;
+      }
+    }
+
+    .shelfTitle::after {
+      content: "";
+      display: flex;
+      width: 100%;
+      height: 1px;
+      background-color: #FFF;
+      position: absolute;
+      margin-top: 20px;
+
+      @media screen and (max-width: 768px) {
+        margin-top: 16px;
+      }
+
+      @media screen and (min-width: 1025px) {
+        max-width: var(--container-max-width-notebook);
+      }
+
+      @media screen and (min-width: 1600px) {
+        max-width: var(--container-max-width-desktop);
+      }
+    }
+
+    .carouselLoading {
+      display: var(--shelf-carousel-display);
+      gap: var(--shelf-carousel-gap);
+      align-items: var(--shelf-carousel-align-items);
+
+      @media (max-width: 1023px) {
+        flex-direction: var(--shelf-carousel-flex-direction-mobile);
+        align-items: center !important;
+      }
+
+      .loadingCard {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+      }
+    }
+
+    .withImage {
+      max-width: 60%;
+    }
+
+    .Carrossel {
+      display: var(--shelf-carousel-display);
+      gap: var(--shelf-carousel-gap);
+      align-items: var(--shelf-carousel-align-items);
+      width: 100%;
+
+      @media (max-width: 1023px) {
+        flex-direction: var(--shelf-carousel-flex-direction-mobile);
+        max-width: 100%;
+      }
+
+      .swiper {
+        flex: var(--shelf-swiper-flex);
+      }
+
+      :global(.swiper) {
+        width: var(--shelf-global-swiper-width);
+        height: var(--shelf-global-swiper-height);
+      }
+
+      :global(.swiper-wrapper) {
+        height: var(--shelf-global-swiper-wrapper-height);
+
+        @media screen and (max-width: 768px) {
+          height: 370px;
+        }
+      }
+
+      :global(.swiper-pagination) {
+        bottom: var(--shelf-global-swiper-pagination-bottom);
+      }
+
+      :global(.swiper-pagination-bullet) {
+        width: var(--swiper-pagination-bullet-width);
+        height: var(--swiper-pagination-bullet-height);
+        border-radius: var(--swiper-pagination-bullet-active-border-radius);
+        background-color: var(--swiper-pagination-bullet-background-color);
+        opacity: var(--swiper-pagination-bullet-opacity);
+        margin: 0 5px;
+        box-shadow: 0px 0px 8px 1px rgba(255, 255, 255, 0.15);
+        -webkit-box-shadow: 0px 0px 8px 1px rgba(255, 255, 255, 0.15);
+        -moz-box-shadow: 0px 0px 8px 1px rgba(255, 255, 255, 0.15);
+      }
+
+      :global(.swiper-pagination-bullet-active) {
+        background: var(--swiper-pagination-bullet-active-background-shelf-2);
+        width: var(--swiper-pagination-bullet-active-width);
+        border-radius: var(--swiper-pagination-bullet-active-border-radius);
+        opacity: var(--swiper-pagination-bullet-active-opacity);
+      }
+    }
+  }
+}

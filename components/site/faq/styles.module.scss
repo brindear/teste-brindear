@@ -1,0 +1,77 @@
+.faq {
+    width: var(--shelf-width);
+    padding: var(--shelf-padding);
+    box-sizing: var(--shelf-box-sizing);
+    display: var(--shelf-display);
+    justify-content: center;
+    align-items: center;
+    margin-top: -50px;
+
+    @media screen and (max-width: 768px) {
+        padding: var(--shelf-padding-mobile);
+        margin-top: 20px;
+    }
+
+    .container {
+        width: var(--container-width);
+
+        @media screen and (min-width: 1025px) {
+            max-width: var(--container-max-width-notebook);
+        }
+
+        @media screen and (min-width: 1600px) {
+            max-width: var(--container-max-width-desktop);
+        }
+
+        .accordion {
+            margin-bottom: 15px !important;
+            overflow: hidden;
+            border: none;
+            box-shadow: none;
+            border-top: 1px solid #e1e1e1;
+            border-bottom: 1px solid #e1e1e1;
+            background-color: transparent;
+
+            transition: all 0.3s ease;
+
+            .Mui-expanded {
+                border-color: var(--primary-color) !important;
+                background: #fafafa;
+            }
+
+            .MuiAccordionSummary-root {
+                padding: 18px 20px;
+                background: #fff;
+
+                &:hover {
+                    background: #f7f7f7;
+                }
+            }
+
+            .MuiAccordionSummary-content {
+                margin: 0 !important;
+            }
+
+            :global(.MuiPaper-root-MuiAccordion-roo) {
+                margin: 0 !important;
+            }
+
+            .question {
+                font-size: 18px;
+                font-weight: 600;
+                color: #333;
+            }
+
+            .answer {
+                font-size: 16px;
+                color: #666;
+                line-height: 1.6;
+            }
+
+            .MuiAccordionDetails-root {
+                padding: 18px 20px 22px;
+                background: #fff;
+            }
+        }
+    }
+}

@@ -1,0 +1,67 @@
+.descriptionContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 40px;
+
+    .container {
+        width: var(--container-width);
+        border-top: 1px solid #353535;
+        padding: 40px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+
+        @media screen and (min-width: 1025px) {
+            max-width: 1400px;
+        }
+
+        @media screen and (min-width: 1600px) {
+            max-width: 1600px;
+        }
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+        }
+
+        .title {
+            font-size: 18px;
+        }
+
+        .description {
+            font-size: 16px;
+        }
+
+        .additionalInfo {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 40px 0;
+
+            .title {
+                font-size: 18px;
+            }
+
+            .info {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+                border-bottom: 1px solid #5f5f5f;
+                padding: 10px 0;
+
+                .infoType {
+                    font-weight: 700;
+                    font-size: 16px;
+                }
+
+                .infoText {
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+}

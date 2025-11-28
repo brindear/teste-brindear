@@ -1,0 +1,38 @@
+.filters {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    .accordion {
+        border: none !important;
+        box-shadow: none;
+        border-left: 1px solid var(--primary-color) !important;
+        border-radius: 0 !important;
+        padding-left: 20px;
+
+        .filterTitle {
+            color: var(--primary-color);
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+        }
+
+        .filterContent {
+            height: 100%;
+            max-height: 600px;
+            overflow-y: auto;
+
+            .formControl {
+
+                span {
+                    font-size: 16px !important;
+                }
+
+                .checkbox {
+                    color: var(--primary-color);
+                }
+            }
+        }
+    }
+}

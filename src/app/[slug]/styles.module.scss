@@ -1,0 +1,131 @@
+.plp {
+    padding: 24px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 90px;
+
+    .container {
+        width: var(--container-width);
+        display: flex;
+        gap: 100px;
+
+        @media screen and (max-width: 1024px) {
+            flex-direction: column;
+        }
+
+        @media screen and (min-width: 1025px) {
+            max-width: 1600px;
+            margin-top: 80px;
+        }
+
+        @media screen and (min-width: 1600px) {
+            max-width: 1800px;
+        }
+
+        .title {
+            font-size: 40px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--shelf-title-text-color);
+            font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+
+            @media screen and (max-width: 768px) {
+                font-size: 30px;
+            }
+        }
+
+        .orderByRow {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+
+            @media screen and (max-width: 1024px) {
+                margin-top: 20px;
+            }
+        }
+
+        .totalItems {
+            margin: 30px 0;
+            font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+            font-size: 15px;
+        }
+
+        .filterContainer {
+            @media screen and (max-width: 768px) {
+                display: none;
+            }
+        }
+
+        .filterMobile {
+            border: 1px solid var(--primary-color);
+            padding: 15px;
+
+            .filterButton {
+                width: 100%;
+                background-color: var(--primary-color);
+            }
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 60px 20px;
+
+            @media (min-width: 768px) {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            @media (min-width: 1024px) {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .paginationWrapper {
+            display: flex;
+            justify-content: center;
+            margin: 60px 0;
+        }
+    }
+}
+
+.drawerHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    height: 60px;
+
+    .text {
+        font-size: 18px;
+        font-family: "Work Sans", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+        font-weight: 700;
+        color: var(--primary-color);
+    }
+
+    .closeButton {
+        color: var(--primary-color);
+        font-size: 18px;
+        padding: 0;
+    }
+}
+
+.carouselLoading {
+    display: var(--shelf-carousel-display);
+    gap: var(--shelf-carousel-gap);
+    justify-content: space-between;
+
+    @media (max-width: 1023px) {
+        flex-direction: var(--shelf-carousel-flex-direction-mobile);
+        align-items: center !important;
+    }
+
+    .loadingCard {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+}
