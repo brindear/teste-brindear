@@ -1,0 +1,80 @@
+:root {
+  /* Colors */
+  --background: #E8E8E8;
+  --primary-color: #151142;
+  --primary-color-hover: #15114283;
+  --secondary-color: #E7512E;
+  --white-label-color: #FFFFFF;
+  --dark-label-color: #0d0a29;
+
+  // Menu Lateral MyAccount
+  // > Container
+  --display-container: flex;
+  --min-height-Container: 100vh;
+
+  // > Sidebar Desktop
+  --width-sidebar-desktop: 220px;
+  --padding-sidebar-desktop: 1rem;
+  --display-on-mobile-sidebar-desktop: none;
+  --display-on-desktop-sidebar-desktop: block;
+
+  // > Sidebar Mobile
+  --padding-sidebar-mobile: 0 0 0 15px;
+  --margin-sidebar-mobile: 25px 0 0 0;
+  --display-sidebar-mobile-on-desktop: none;
+
+  // > Drawer
+  --width-drawer-sidebar: 220px;
+  --padding-drawer-sidebar: 1rem;
+
+  // > Lista de Páginas
+  --list-style-sidebar: none;
+  --padding-list-sidebar: 0;
+
+  // > Itens
+  --margin-list-item-sidebar: 0 0 0.75rem 0;
+
+  // > Links
+  --display-sidebar-link: block;
+  --padding-sidebar-link: 0.5rem 1rem;
+  --text-decoration-sidebar-link: none;
+  --color-sidebar-link: #333;
+  --transition-sidebar-link: background 0.2s;
+
+  // > Link Ativo
+  --font-weight-sidebar-link: 700;
+  --display-sidebar-link: flex;
+  --align-items-sidebar-link: center;
+  --position-sidebar-link: relative;
+  --hover-sidebar-link-color: #FFFFFF;
+
+  // > Barrinha Link Ativo
+  --content-bar-sidebar: "";
+  --width-bar-sidebar: 5px;
+  --height-bar-sidebar: 35px;
+  --position-bar-sidebar: absolute;
+  --left-bar-sidebar: 0;
+
+  // > Content My Account
+  --flex-content-my-account: 1;
+  --padding-content-my-account: 2rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+main {
+  padding: var(--padding-main);
+}
